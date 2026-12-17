@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "announcements": [
+    {
+      "id": "review-language-request-2026-12",
+      "publishedUtc": "2026-12-17T00:00:00Z",
+      "expiresUtc": "2027-02-01T00:00:00Z",
+      "audience": "all",
+      "link": "https://play.google.com/store/apps/details?id=com.circlecraft.app",
+      "translations": {
+        "en-GB": {
+          "title": "A message from the developer",
+          "body": "How are you finding CircleCraft? If you have a moment, please consider rating and reviewing CircleCraft on Google Play. Your feedback helps us improve the app and reach more musicians around the world.\n\nWe are also considering adding support for more languages. If you would like to use CircleCraft in your preferred language, please tell us which language in your review.\n\nThank you for supporting CircleCraft!\n\nAndrew — CircleCraft Developer",
+          "button": "Rate CircleCraft"
+        },
+        "de-DE": {
+          "title": "Eine Nachricht vom Entwickler",
+          "body": "Wie gefällt Ihnen CircleCraft? Wenn Sie einen Moment Zeit haben, würden wir uns über eine Bewertung und Rezension auf Google Play freuen. Ihr Feedback hilft uns, die App zu verbessern und mehr Musikerinnen und Musiker weltweit zu erreichen.\n\nWir überlegen außerdem, weitere Sprachen anzubieten. Wenn Sie CircleCraft in Ihrer bevorzugten Sprache nutzen möchten, teilen Sie uns bitte in Ihrer Rezension mit, welche Sprache Sie sich wünschen.\n\nVielen Dank für Ihre Unterstützung!\n\nAndrew — Entwickler von CircleCraft",
+          "button": "CircleCraft bewerten"
+        },
+        "es-ES": {
+          "title": "Un mensaje del desarrollador",
+          "body": "¿Qué te parece CircleCraft? Si tienes un momento, te agradeceríamos que valoraras CircleCraft y dejaras una reseña en Google Play. Tus comentarios nos ayudan a mejorar la aplicación y a llegar a más músicos de todo el mundo.\n\nTambién estamos valorando añadir más idiomas. Si te gustaría utilizar CircleCraft en tu idioma preferido, dinos en tu reseña qué idioma te gustaría que añadiéramos.\n\n¡Gracias por apoyar a CircleCraft!\n\nAndrew — Desarrollador de CircleCraft",
+          "button": "Valorar CircleCraft"
+        },
+        "fr-FR": {
+          "title": "Un message du développeur",
+          "body": "Que pensez-vous de CircleCraft ? Si vous avez un instant, pensez à noter CircleCraft et à laisser un avis sur Google Play. Vos commentaires nous aident à améliorer l’application et à toucher davantage de musiciens dans le monde entier.\n\nNous envisageons également d’ajouter de nouvelles langues. Si vous souhaitez utiliser CircleCraft dans votre langue préférée, indiquez-nous laquelle dans votre avis.\n\nMerci de soutenir CircleCraft !\n\nAndrew — Développeur de CircleCraft",
+          "button": "Noter CircleCraft"
+        },
+        "hi-IN": {
+          "title": "डेवलपर का संदेश",
+          "body": "आपको CircleCraft कैसा लग रहा है? अगर आपके पास थोड़ा समय हो, तो कृपया Google Play पर CircleCraft को रेटिंग दें और अपनी समीक्षा लिखें। आपकी प्रतिक्रिया हमें ऐप को बेहतर बनाने और दुनिया भर के अधिक संगीतकारों तक पहुँचने में मदद करती है।\n\nहम और भाषाओं का समर्थन जोड़ने पर भी विचार कर रहे हैं। यदि आप CircleCraft को अपनी पसंदीदा भाषा में इस्तेमाल करना चाहते हैं, तो कृपया अपनी समीक्षा में बताएं कि आप कौन-सी भाषा चाहते हैं।\n\nCircleCraft का समर्थन करने के लिए धन्यवाद!\n\nAndrew — CircleCraft डेवलपर",
+          "button": "CircleCraft को रेटिंग दें"
+        },
+        "id": {
+          "title": "Pesan dari pengembang",
+          "body": "Bagaimana pengalaman Anda menggunakan CircleCraft? Jika Anda memiliki waktu, pertimbangkan untuk memberi rating dan menulis ulasan CircleCraft di Google Play. Masukan Anda membantu kami meningkatkan aplikasi dan menjangkau lebih banyak musisi di seluruh dunia.\n\nKami juga sedang mempertimbangkan penambahan dukungan bahasa. Jika Anda ingin menggunakan CircleCraft dalam bahasa pilihan Anda, beri tahu kami bahasa yang Anda inginkan dalam ulasan Anda.\n\nTerima kasih telah mendukung CircleCraft!\n\nAndrew — Pengembang CircleCraft",
+          "button": "Beri rating CircleCraft"
+        },
+        "it-IT": {
+          "title": "Un messaggio dallo sviluppatore",
+          "body": "Come ti trovi con CircleCraft? Se hai un momento, ti invitiamo a valutare CircleCraft e a lasciare una recensione su Google Play. Il tuo feedback ci aiuta a migliorare l’app e a raggiungere più musicisti in tutto il mondo.\n\nStiamo anche valutando l’aggiunta di altre lingue. Se desideri usare CircleCraft nella tua lingua preferita, indicaci quale lingua vorresti nella tua recensione.\n\nGrazie per il tuo sostegno a CircleCraft!\n\nAndrew — Sviluppatore di CircleCraft",
+          "button": "Valuta CircleCraft"
+        },
+        "ja-JP": {
+          "title": "開発者からのメッセージ",
+          "body": "CircleCraftの使い心地はいかがですか？ お時間がありましたら、Google PlayでCircleCraftの評価やレビューをぜひお寄せください。皆さまのご意見は、アプリの改善と世界中のより多くの音楽愛好家への普及に役立ちます。\n\nまた、対応言語の追加も検討しています。CircleCraftをお好きな言語で使いたい方は、ご希望の言語をレビューでお知らせください。\n\nCircleCraftを応援していただき、ありがとうございます！\n\nAndrew — CircleCraft開発者",
+          "button": "CircleCraftを評価する"
+        },
+        "ko-KR": {
+          "title": "개발자의 메시지",
+          "body": "CircleCraft를 사용해 보니 어떠신가요? 잠시 시간을 내어 Google Play에서 CircleCraft에 평점을 남기고 리뷰를 작성해 주시면 감사하겠습니다. 여러분의 의견은 앱을 개선하고 전 세계 더 많은 음악인에게 알리는 데 도움이 됩니다.\n\n현재 더 많은 언어를 지원하는 방안도 검토하고 있습니다. 원하는 언어로 CircleCraft를 사용하고 싶으시다면 리뷰에 어떤 언어를 원하시는지 알려 주세요.\n\nCircleCraft를 응원해 주셔서 감사합니다!\n\nAndrew — CircleCraft 개발자",
+          "button": "CircleCraft 평가하기"
+        },
+        "pt-BR": {
+          "title": "Uma mensagem do desenvolvedor",
+          "body": "O que você está achando do CircleCraft? Se tiver um tempinho, considere avaliar o CircleCraft e escrever uma resenha no Google Play. Sua opinião nos ajuda a melhorar o aplicativo e a alcançar mais músicos no mundo todo.\n\nTambém estamos considerando oferecer suporte a mais idiomas. Se você gostaria de usar o CircleCraft no seu idioma de preferência, conte para nós na sua avaliação qual idioma você gostaria que fosse adicionado.\n\nObrigado por apoiar o CircleCraft!\n\nAndrew — Desenvolvedor do CircleCraft",
+          "button": "Avaliar CircleCraft"
+        },
+        "tr-TR": {
+          "title": "Geliştiriciden bir mesaj",
+          "body": "CircleCraft deneyiminiz nasıl? Vaktiniz varsa lütfen Google Play’de CircleCraft’ı puanlamayı ve bir yorum yazmayı düşünün. Geri bildiriminiz, uygulamayı geliştirmemize ve dünyanın dört bir yanındaki daha fazla müzisyene ulaşmamıza yardımcı olur.\n\nAyrıca daha fazla dil desteği eklemeyi değerlendiriyoruz. CircleCraft’ı tercih ettiğiniz dilde kullanmak isterseniz, yorumunuzda hangi dili istediğinizi lütfen belirtin.\n\nCircleCraft’ı desteklediğiniz için teşekkür ederiz!\n\nAndrew — CircleCraft Geliştiricisi",
+          "button": "CircleCraft’ı değerlendir"
+        },
+        "vi": {
+          "title": "Lời nhắn từ nhà phát triển",
+          "body": "Bạn thấy CircleCraft như thế nào? Nếu có chút thời gian, hãy cân nhắc chấm điểm và viết đánh giá về CircleCraft trên Google Play. Ý kiến của bạn giúp chúng tôi cải thiện ứng dụng và tiếp cận nhiều người yêu âm nhạc hơn trên khắp thế giới.\n\nChúng tôi cũng đang cân nhắc hỗ trợ thêm ngôn ngữ. Nếu bạn muốn sử dụng CircleCraft bằng ngôn ngữ mình yêu thích, vui lòng cho chúng tôi biết bạn muốn ngôn ngữ nào trong bài đánh giá.\n\nCảm ơn bạn đã ủng hộ CircleCraft!\n\nAndrew — Nhà phát triển CircleCraft",
+          "button": "Đánh giá CircleCraft"
+        },
+        "zh-TW": {
+          "title": "來自開發者的訊息",
+          "body": "您覺得 CircleCraft 使用起來如何？如果您有空，歡迎在 Google Play 為 CircleCraft 評分並留下評論。您的意見能幫助我們改善應用程式，並讓世界各地更多音樂愛好者認識 CircleCraft。\n\n我們也正在考慮新增更多語言支援。如果您希望以自己偏好的語言使用 CircleCraft，請在評論中告訴我們您希望新增哪一種語言。\n\n感謝您支持 CircleCraft！\n\nAndrew — CircleCraft 開發者",
+          "button": "為 CircleCraft 評分"
+        }
+      }
+    }
+  ]
+}
